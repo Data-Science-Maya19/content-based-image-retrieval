@@ -1,0 +1,31 @@
+# Build folders
+build/
+results/
+data/
+output/
+
+# VSCode
+.vscode/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# DLLs
+*.dll
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
